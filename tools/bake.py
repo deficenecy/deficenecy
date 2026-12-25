@@ -10,10 +10,10 @@ def film(name,ls,cols,rows,gamma,levels,ink,flat=.085):
 def bit(l,f): Image.fromarray(np.round(np.clip(l,0,1)*3).astype("u1")*85).save(f"{K}/{f}.webp",lossless=True,method=6,quality=100); print(f,os.path.getsize(f"{K}/{f}.webp")//1024)
 L5,I5=(0,.12,.28,.46,.66,.84),("#444444","#6e6e6e","#979797","#bdbdbd","#dedede","#ffffff")
 L3,I3=(0,.3,.62),("#6c6c6c","#adadad","#f6f6f6")
-def skull(): film("skull",[tone(lum(f"{FR}/s{i:03}.png"),.03,.88) for i in [*range(102,120),*range(102)],72,43,.95,L5,I5)
+def skull(): film("skull",[tone(lum(f"{FR}/s{i:03}.png"),.03,.88) for i in [*range(102,120),*range(102)]],72,43,.95,L5,I5)
 def heart_lum(f):
     l=np.asarray(Image.fromarray((lum(f)*255).astype("u1")).crop((48, -1, 320, 338)),"f4")/255
-    l=l+1.5*np.minimum(l-gf(l,5),0)+.4*np.maximum(l-gf(l,5),0); return np.clip(l*1.3,0,1)**1.12
+    l=l+3.4*np.minimum(l-gf(l,7),0)+.4*np.maximum(l-gf(l,5),0); return np.clip(l*1.2,0,1)**1.5
 def heart(): film("heart",[heart_lum(f"{HB}/h{i:02}.png") for i in range(26)],84,63,.8,L5,I5,.1)
 def rifle():
     a=np.asarray(Image.open("ak.png"),"f4")/255; a=np.pad(a,((6,4),(4,6))); film("rifle",[np.clip(a*1.5,0,1)**.8],158,34,1.0,L3,I3)
