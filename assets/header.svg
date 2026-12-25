@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Abdulaziz. Medical student and vibe coder.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#fff}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.p{stroke-dasharray:16 84;animation:run 5s linear infinite}
+.w1{animation:sway 11s ease-in-out infinite alternate}
+.w2{animation:sway 15s ease-in-out infinite alternate-reverse}
+.c{animation:blink 1.1s steps(1) infinite}
+@keyframes run{from{stroke-dashoffset:16}to{stroke-dashoffset:-84}}
+@keyframes sway{from{transform:translate(-60px,-8px)}to{transform:translate(60px,10px)}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.p,.w1,.w2,.c{animation:none}.p{stroke-dasharray:none}}
+</style>
+<defs>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071a2e"/><stop offset=".55" stop-color="#0d3b52"/><stop offset="1" stop-color="#0b5a5c"/></linearGradient>
+<linearGradient id="w" x1="0" x2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="r"><rect width="1200" height="340" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="1200" height="340" fill="url(#b)"/>
+<path class="w1" fill="url(#w)" d="M-100 190C200 90 420 280 700 180S1100 90 1300 170V215C1080 150 900 260 690 225S200 170 -100 240Z"/>
+<path class="w2" fill="url(#w)" d="M-100 230C180 300 420 130 720 215S1120 260 1300 190V225C1100 300 900 250 700 245S180 330 -100 260Z"/>
+<text x="64" y="118" font-size="68" font-weight="700">Abdulaziz</text>
+<text x="66" y="164" font-size="27" fill-opacity=".9">Medical student by day, vibe coder by night</text>
+<g fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M956 106l15-27 15 27z"/><circle cx="1022" cy="93" r="14"/><path d="M1060 80l26 26m0-26l-26 26"/><rect x="1111" y="80" width="26" height="26"/>
+</g>
+<g fill="none" stroke="#7df5d0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M0 250 h70 q12 -18 24 0 h14 l8 10 l14 -76 l16 102 l10 -36 h16 q18 -28 36 0 h32 h70 q12 -18 24 0 h14 l8 10 l14 -76 l16 102 l10 -36 h16 q18 -28 36 0 h32 h70 q12 -18 24 0 h14 l8 10 l14 -76 l16 102 l10 -36 h16 q18 -28 36 0 h32 h70 q12 -18 24 0 h14 l8 10 l14 -76 l16 102 l10 -36 h16 q18 -28 36 0 h32 h70 q12 -18 24 0 h14 l8 10 l14 -76 l16 102 l10 -36 h16 q18 -28 36 0 h32" stroke-opacity=".22"/><path class="p" pathLength="100" d="M0 250 h70 q12 -18 24 0 h14 l8 10 l14 -76 l16 102 l10 -36 h16 q18 -28 36 0 h32 h70 q12 -18 24 0 h14 l8 10 l14 -76 l16 102 l10 -36 h16 q18 -28 36 0 h32 h70 q12 -18 24 0 h14 l8 10 l14 -76 l16 102 l10 -36 h16 q18 -28 36 0 h32 h70 q12 -18 24 0 h14 l8 10 l14 -76 l16 102 l10 -36 h16 q18 -28 36 0 h32 h70 q12 -18 24 0 h14 l8 10 l14 -76 l16 102 l10 -36 h16 q18 -28 36 0 h32"/>
+</g>
+<text class="m" x="66" y="316" font-size="20" fill-opacity=".8">$ study --then ship<tspan class="c">_</tspan></text>
+</g>
+</svg>
